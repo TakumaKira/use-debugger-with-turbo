@@ -1,0 +1,15 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "dev": {
+      "cache": false,
+      "persistent": true,
+      "outputs": []
+    },
+    "dev:brk": {
+      "cache": false,
+      "persistent": true,
+      "outputs": []
+    }
+  }
+}

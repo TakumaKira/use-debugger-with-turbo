@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "pwa-node",
+      "request": "attach",
+      "name": "Attach to API (9229)",
+      "port": 9229,
+      "restart": true,
+      "timeout": 30000,
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "pwa-node",
+      "request": "launch",
+      "name": "Start Turbo dev:brk (root)",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["dev:brk"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Run Turbo dev:brk + Attach",
+      "configurations": ["Start Turbo dev:brk (root)", "Attach to API (9229)"]
+    }
+  ]
+}
